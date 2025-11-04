@@ -1,0 +1,10 @@
+Python felt the most flexible but also the least safe, since it allows variables to change types freely at runtime.
+C# felt the safest because of its strict compile-time type checking and explicit conversions.
+TypeScript balanced safety and flexibility well, offering type safety with optional looseness through any.
+C#’s immutability via records made it very clear when data should not change, which felt robust.
+Python’s tuple immutability was simple but limited to sequences.
+TypeScript’s as const immutability surprised me with how effective it was for objects.
+The strong typing in C# prevented type errors early, improving reliability.
+Python’s dynamic typing made experimentation quick but riskier.
+TypeScript’s compiler feedback was helpful in spotting mistakes early.
+Overall, C# felt safest, Python was easiest, and TypeScript offered the best balance between both.
